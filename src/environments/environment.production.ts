@@ -4,11 +4,11 @@ export const environment = {
     clientId: 'e2d52786-8292-433e-a464-d575268eca38',
     tenantId: '5fb0afd3-b475-47e9-862b-1ce06143be35',
     authority: 'https://login.microsoftonline.com/5fb0afd3-b475-47e9-862b-1ce06143be35',
-    // TODO: reemplazar por el dominio real una vez desplegado el frontend.
-    redirectUri: 'https://andesstay.example.com',
-    postLogoutRedirectUri: 'https://andesstay.example.com/login',
+    // Se resuelve solo a la URL publica donde quede desplegado el frontend en AWS.
+    redirectUri: window.location.origin,
+    postLogoutRedirectUri: window.location.origin,
   },
   apiScope: 'api://e2d52786-8292-433e-a464-d575268eca38/read',
-  // TODO: reemplazar por la URL del API Gateway de AWS una vez desplegado.
-  bffUrl: 'https://api.andesstay.example.com',
+  // El frontend y el BFF viven en el mismo origen del API Gateway de AWS.
+  bffUrl: window.location.origin,
 };

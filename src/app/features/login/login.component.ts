@@ -19,7 +19,7 @@ export class LoginComponent {
   ) {
     this.sessionExpired = this.route.snapshot.queryParamMap.get('sessionExpired') === 'true';
     if (!this.sessionExpired && this.msalService.instance.getActiveAccount()) {
-      this.router.navigateByUrl('/reservations');
+      this.router.navigateByUrl('/dashboard');
     }
   }
 

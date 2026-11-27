@@ -55,8 +55,8 @@ export const routes: Routes = [
         canActivate: [roleGuard],
         data: { roles: ['Admin', 'Auditor'] },
       },
-      { path: '', pathMatch: 'full', redirectTo: 'reservations' },
+      { path: '', pathMatch: 'full', redirectTo: 'dashboard' },
     ],
   },
-  { path: '**', redirectTo: 'reservations' },
+  { path: '**', redirectTo: 'dashboard' },
 ];
