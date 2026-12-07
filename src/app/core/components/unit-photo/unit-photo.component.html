@@ -1,8 +1,0 @@
-@if (imageUrl) {
-  <img [src]="imageUrl" alt="" class="unit-photo-img" />
-} @else if (type === 'CABANA') {
-  <img src="/images/cabana.svg" alt="" class="unit-photo-img" />
-} @else {
-  <img src="/images/habitacion.svg" alt="" class="unit-photo-img" />
-}
-<span class="unit-type-badge">{{ type === 'CABANA' ? 'Cabaña' : 'Habitación' }}</span>
